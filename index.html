@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js form</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+
+
+ 
+  <div class="school-name">ADC School System</div>
+  <div class="box">
+    <h2>Student Registration</h2>
+
+    <input type="text" id="n" placeholder="Student Name"><br>
+    <input type="text" id="r" placeholder="Roll Number"><br>
+    <input type="text" id="c" placeholder="Class"><br>
+
+    <button class="btn-register" onclick="register(n.value, r.value, c.value)">
+      Register
+    </button>
+
+    <button class="btn-cancel" onclick="clearForm()">
+      Cancel
+    </button>
+  </div>
+
+
+  <script src="index.js"></script>
+
+</body>
+</html>
+ 

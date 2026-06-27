@@ -1,0 +1,96 @@
+  body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #a0cdc5, #9face6);
+
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+
+.school-name {
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.box {
+  width: 90%;              
+  max-width: 350px;       
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 15px gray;
+  text-align: center;
+}
+
+
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+
+input {
+  width: 100%;             
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  box-sizing: border-box;  
+}
+
+input:focus {
+  border-color: #6c63ff;
+}
+
+
+button {
+  width: 48%;
+  padding: 10px;
+  margin: 10px 1%;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+
+.btn-register {
+  background: #606077;
+}
+
+.btn-register:hover {
+  background: #5548c8;
+}
+
+.btn-cancel {
+  background: #ff4d4d;
+}
+
+.btn-cancel:hover {
+  background: #cc0000;
+}
+@media (max-width: 400px) {
+  .box {
+    padding: 20px;
+  }
+
+  .school-name {
+    font-size: 24px;
+  }
+
+  button {
+    width: 100;
+    margin: 5px 0;
+  }
+};
